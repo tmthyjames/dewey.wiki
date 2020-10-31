@@ -30,3 +30,15 @@ Should there be a task table for unique tasks? Then a card table for transaction
 * brush teeth will have attrs like: day_section, description, cadence, etc. These shouldn't be stored in the card table.
 
 The Card table should be transactional and record what the state of each non-task attr is at a specific time. 
+
+
+***
+
+
+Instead of deleting cards on reset, to be able to persist the state of cards cards will need to be removed from lists on pull and the same cards placed back on the appropriate list on push. 
+
+
+
+
+
+
